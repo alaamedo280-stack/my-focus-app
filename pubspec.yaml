@@ -1,0 +1,11 @@
+name: my_focus_app
+description: A 5-minute productivity timer app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
